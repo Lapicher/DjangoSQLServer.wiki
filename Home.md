@@ -13,27 +13,27 @@ Unzip de package:
 `user@ubuntu:~$ tar xf unixodbc_2.2.14p2.orig.tar.gz`
 
 ***
-Entramos en la carpeta creada al desempaquetar
+Get in the unzipped folder:
 
 ***
 
 `user@ubuntu:~$ cd unixODBC-2.2.14-p2`
  
 ***
-Vamos a modificar el script configure
+Let's to edit the configure script:
 `nano configure`
 
-Buscamos (con CTRL + W) la línea
+Search (con CTRL + W) the line:
 
 LIB_VERSION="2:0:0"
 
-y la remplazamos por
+and replace it with:
 
 LIB_VERSION="1:0:0" 
 
 ***
 
-Ahora se procede a la instalación de unixODBC
+Now, we do the installation of unixODBC
 
 ***
 
